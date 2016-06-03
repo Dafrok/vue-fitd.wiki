@@ -4,7 +4,7 @@
 
 ### Base
 
-- [ ] LayoutGlobal
+- [x] LayoutGlobal
 - [ ] Layout
 - [ ] Button
 
