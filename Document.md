@@ -11,20 +11,30 @@
 ###### Directive
 
 - `bool` single-line
-- `string` height
+- `string` height (px | em | cm | ...etc.)
 
 ##### Footer
 
 ###### Directive
 
 - `bool` single-line
-- `string` height 
+- `string` height (px | em | cm | ...etc.)
 
 ##### Sidebar
 
 ###### Directive
 
-- `string` width
-- `string` align
+- `string` width (px | em | cm | ...etc.)
+- `string` align (left | right)
 
 ##### Section
+
+#### Layout
+
+##### Row
+
+###### Directive
+
+- `string` type (flex)
+- `string` align (top | middle | bottom)
+- `string` justify (space-around | start | center | end | space-between)
