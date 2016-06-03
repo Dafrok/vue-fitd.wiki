@@ -38,3 +38,13 @@
 - `string` type (flex)
 - `string` align (top | middle | bottom)
 - `string` justify (space-around | start | center | end | space-between)
+
+##### Col
+
+###### Directive
+
+- `int` span (0~24)
+- `int` order (0~24)
+- `int` offset (0~24)
+- `int` push (0~24)
+- `int` pull (0~24)
