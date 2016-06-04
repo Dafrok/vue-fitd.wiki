@@ -48,3 +48,18 @@
 - `int` offset (0~24)
 - `int` push (0~24)
 - `int` pull (0~24)
+
+### Form
+
+##### Button
+
+###### Directive
+
+- `string` type
+- `bool` disabled
+- `bool` loading
+- `bool` rounded
+- `string` size (lg | sm | xs )
+- `boot` active
+- `string` addon-left (font-awesome classname)
+- `string` addon-right (font-awesome classname)
