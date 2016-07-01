@@ -12,7 +12,7 @@
 
 - [ ] Pagination
 - [ ] Table
-- [ ] Modal
+- [x] Modal
 - [ ] Message
 - [ ] Collapse
 - [ ] Tree
@@ -24,7 +24,7 @@
 
 ### Form
 
-- [ ] Input
+- [x] Input
 - [ ] Number
 - [ ] AutoComplete
 - [ ] Select
