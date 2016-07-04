@@ -6,11 +6,10 @@
 
 - [x] LayoutGlobal
 - [x] Layout
-- [x] Button
 
 ### View
 
-- [ ] Pagination
+- [x] Pagination
 - [ ] Table
 - [x] Modal
 - [ ] Message
@@ -24,6 +23,7 @@
 
 ### Form
 
+- [x] Button
 - [x] Input
 - [ ] Number
 - [ ] AutoComplete
