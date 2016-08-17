@@ -39,7 +39,7 @@
 ### Navigation
 
 - [ ] Menu
-- [ ] Tabs
+- [x] Tabs
 
 ### Style
 
