@@ -16,7 +16,7 @@
 - [ ] Collapse
 - [ ] Tree
 - [ ] JSONTree
-- [ ] Image
+- [x] Image
 - [ ] ScrollListen
 - [ ] ToolTip
 - [ ] Progress
